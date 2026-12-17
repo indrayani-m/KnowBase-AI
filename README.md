@@ -195,6 +195,9 @@ KnowBase-AI retrieves relevant information from both policy documents and genera
 
 **GitHub Repository:** [indrayani-m/KnowBase-AI](https://github.com/indrayani-m/KnowBase-AI)
 
+**Screenshots:**
+![Dashboard](screenshots/dashboard.png)
+
 ## 🔮 Future Enhancements
 
 - Hybrid retrieval combining semantic search and keyword-based BM25 retrieval.
