@@ -1,4 +1,5 @@
-
+import os
+import streamlit as st
 import re
 
 from dotenv import load_dotenv
@@ -7,9 +8,23 @@ from langchain_core.prompts import ChatPromptTemplate
 
 load_dotenv()
 
+# Get Gemini API key
+api_key = os.getenv("GEMINI_API_KEY")
+
+# Use Streamlit Secrets when deployed
+if not api_key:
+    try:
+        api_key = st.secrets["GEMINI_API_KEY"]
+    except Exception:
+        api_key = None
+
+if not api_key:
+    raise ValueError("GEMINI_API_KEY not found!")
+
 # Initialize Gemini
 llm = ChatGoogleGenerativeAI(
-    model="gemini-3.8-flash"
+    model="gemini-3.8-flash",
+    google_api_key=api_key
 )
 
 # Prompt for document-grounded answers with citations
