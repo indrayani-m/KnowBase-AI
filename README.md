@@ -212,8 +212,6 @@ KnowBase-AI retrieves relevant information from both policy documents and genera
 
 Computer Engineering Student | AI/ML & Data Science Enthusiast
 
-- GitHub: [@indrayani-m](https://github.com/indrayani-m)
-- LinkedIn: [Add your LinkedIn profile](ADD_LINKEDIN_URL)
 
 ---
 
